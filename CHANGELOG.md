@@ -7,5 +7,5 @@
 - Ten reusable Kilo skills.
 - Seven project rules loaded via `kilo.jsonc`.
 - Governance, orchestration, quality, architecture, and release documentation.
-- MIT License selected (copyright attribution pending).
+- MIT License selected (copyright held by Ali Haydoura).
 - Installation, compatibility, and maintenance guides.

@@ -44,7 +44,7 @@ Kilo discovers agents, skills, and rules from `.kilo/`. Project configuration is
 
 ## License
 
-MIT License. See `LICENSE` and `docs/release/license-decision.md` for attribution status.
+MIT License. Copyright (c) 2026 Ali Haydoura. See `LICENSE`.
 
 ## Contributing
 

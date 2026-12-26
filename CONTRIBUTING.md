@@ -22,4 +22,4 @@ Thank you for contributing to the Kilo Multi-Agent System.
 
 ## License
 
-MIT License. Copyright attribution is pending confirmation (see `docs/release/license-decision.md`).
+MIT License. Copyright (c) 2026 Ali Haydoura.
