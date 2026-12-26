@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This directory holds architecture documentation for the your project application.
+This directory holds architecture documentation for the project.
 
 ## Architecture decisions
 

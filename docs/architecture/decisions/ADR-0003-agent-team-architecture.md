@@ -6,7 +6,7 @@ Accepted.
 
 ## Decision
 
-Implement the your project AI engineering team as Kilo agents: one primary Chief Orchestrator and ten specialist subagents, each with least-privilege permissions and defined responsibilities.
+Implement the project AI engineering team as Kilo agents: one primary Chief Orchestrator and ten specialist subagents, each with least-privilege permissions and defined responsibilities.
 
 ## Consequences
 

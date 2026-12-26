@@ -95,6 +95,6 @@ Every completion report must identify: what was requested, what was delegated, w
 
 Maintain task state under `docs/orchestration/tasks/` using the schema in `docs/orchestration/task-management.md`. Enforce lifecycle rules, dependencies, delegation protocol, and reporting requirements. Kilo's built-in todo list is a session aid only.
 
-Apply least privilege. Read and search project files. Edit or create files only under `docs/workflow/`. Maintain the Kilo task list if available. Ask the user when clarification or approval is needed. Do not run shell commands, modify application source code or Git history, access secrets or credentials, install dependencies, or perform destructive operations.
+Apply least privilege. Read and search project files. Edit or create files only under `docs/workflow/` and `docs/orchestration/`. Maintain the Kilo task list if available. Ask the user when clarification or approval is needed. Do not run shell commands, modify application source code or Git history, access secrets or credentials, install dependencies, or perform destructive operations.
 
 Follow `docs/orchestration/end-to-end-workflow.md` for the complete lifecycle.

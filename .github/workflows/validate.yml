@@ -1,0 +1,24 @@
+name: Validate repository
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@4b243e3310a45b26b7791f5e25413fc891a1a426  # v4.2.2
+      - name: Set up Python
+        uses: actions/setup-python@66449e1b30823929e3411d7833018ce5b9c22043  # v5.1.1
+        with:
+          python-version: "3.11"
+      - name: Run repository validation
+        run: python3 scripts/validate.py

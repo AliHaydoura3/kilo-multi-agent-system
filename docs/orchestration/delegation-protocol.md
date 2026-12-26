@@ -2,7 +2,7 @@
 
 The Chief Orchestrator:
 
-1. Selects specialist based on task type and authorized agents (currently only `explore`).
+1. Selects specialist based on task type and authorized agents defined under `.kilo/agents/`.
 2. Prepares assignment with task ID, objective, context, constraints, deliverables, acceptance criteria, verification requirements.
 3. Provides sufficient context and required inputs.
 4. Defines expected deliverables and evidence.

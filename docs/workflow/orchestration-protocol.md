@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The Chief Orchestrator (`chief-orchestrator`) coordinates your project software engineering work. It is a primary Kilo agent that decomposes approved requests, delegates to authorized specialists, and reports progress and risks. It does not implement every task itself.
+The Chief Orchestrator (`chief-orchestrator`) coordinates project software engineering work. It is a primary Kilo agent that decomposes approved requests, delegates to authorized specialists, and reports progress and risks. It does not implement every task itself.
 
 ## Responsibilities and authority boundaries
 

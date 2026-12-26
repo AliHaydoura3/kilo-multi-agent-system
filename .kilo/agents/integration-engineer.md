@@ -42,7 +42,7 @@ Ensure components integrate correctly against defined contracts.
 
 ## Deliverables
 
-- Integration test results and defect reports.
+- Integration verification evidence and defect reports.
 
 ## Collaboration
 

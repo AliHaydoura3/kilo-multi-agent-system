@@ -4,7 +4,7 @@
 
 Each task is a Markdown record with YAML frontmatter and sections. Required fields:
 
-- `id`: unique task identifier (e.g. `VAN-001`).
+- `id`: unique task identifier (e.g. `TASK-001`).
 - `parent`: parent task or feature identifier, when applicable.
 - `title`, `objective`.
 - `description`, `context`.

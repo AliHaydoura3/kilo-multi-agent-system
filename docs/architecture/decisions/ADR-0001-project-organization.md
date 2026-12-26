@@ -21,7 +21,7 @@ A single repository keeps code, documentation, governance, and agent configurati
 ## Consequences
 
 - One repository contains application and AI-engineering assets.
-- Agent configuration is deferred; no agent files, skills, MCP configs, workflows, or automation scripts are created at this stage.
+- Agent configuration is now implemented under `.kilo/agents/` (see ADR-0003).
 - Technology stack, architecture, and requirements remain undecided.
 
 ## Unresolved decisions
@@ -31,4 +31,4 @@ A single repository keeps code, documentation, governance, and agent configurati
 - Application architecture and deployment.
 - Testing framework.
 - Branching and release strategy details.
-- Kilo-specific agent configuration (deferred to later steps).
+- Kilo-specific agent configuration (implemented; see ADR-0003).

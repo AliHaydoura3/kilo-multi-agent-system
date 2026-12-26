@@ -5,10 +5,14 @@ This directory contains project, governance, and architecture documentation.
 ## Sections
 
 - `project/` — project purpose, scope, stakeholders, and open questions.
-- `governance/` — authority, engineering standards, security, Git, and testing policies.
-- `architecture/` — architecture documentation and decision records (ADRs).
+- `governance/` — authority, engineering standards, security, Git, testing, tool permissions, model selection, and quality policies.
+- `architecture/` — architecture documentation, agent architecture, and decision records (ADRs).
 - `workflow/` — AI-assisted engineering workflow documentation, including orchestration.
-- `orchestration/` — task management, lifecycle, delegation, coordination, and decision records.
+- `orchestration/` — task management, lifecycle, delegation, coordination, decision records, and end-to-end workflow.
+- `quality/` — quality gates, testing and verification, code quality, verification evidence, failure recovery, acceptance, and report templates.
+- `release/` — installation, compatibility, maintenance, and license decision guides.
+- `integrations/` — candidate integration documentation.
+- `knowledge/` — reusable project knowledge categories.
 
 ## Conventions
 

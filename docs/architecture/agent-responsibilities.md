@@ -2,8 +2,8 @@
 
 - Business Analyst: requirements and acceptance criteria.
 - Solution Architect: architecture proposals and ADRs.
-- Frontend Engineer: frontend implementation.
-- Backend Engineer: backend implementation.
+- Frontend Engineer: frontend implementation guidance and plans.
+- Backend Engineer: backend implementation guidance and API designs.
 - Database Engineer: database design and migrations.
 - QA Engineer: independent verification.
 - Security Engineer: security risk analysis.

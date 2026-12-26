@@ -2,7 +2,7 @@
 
 ## Purpose
 
-your project is a software project whose application requirements, technology stack, architecture, and domain model are not yet finalized. This charter defines the project's purpose and scope at the foundation level and records what remains undecided.
+The project is a software project whose application requirements, technology stack, architecture, and domain model are not yet finalized. This charter defines the project's purpose and scope at the foundation level and records what remains undecided.
 
 ## Primary deliverable
 
@@ -10,9 +10,9 @@ The application is the primary deliverable. Engineering standards, governance, a
 
 ## Role of the AI-agent workflow
 
-The project will eventually use specialized AI agents coordinated by a Chief Orchestrator, with human supervision and approval, running in Kilo Desktop on Linux. The workflow is a means of developing the application, not a replacement for human ownership. Intended roles are documented in `docs/governance/authority-and-approval.md`.
+The project uses specialized AI agents coordinated by a Chief Orchestrator, with human supervision and approval, running in Kilo Desktop on Linux. The workflow is a means of developing applications, not a replacement for human ownership. Intended roles are documented in `docs/governance/authority-and-approval.md`.
 
-No agent configuration files, skills, MCP configurations, workflows, or automation scripts have been created. The Kilo-specific implementation is deferred to later steps.
+Agent configuration files, skills, rules, workflows, and automation scripts are provided under `.kilo/` and are ready for use in Kilo.
 
 ## Stakeholders and human ownership
 

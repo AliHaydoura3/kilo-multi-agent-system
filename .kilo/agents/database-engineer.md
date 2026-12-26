@@ -1,5 +1,5 @@
 ---
-description: Designs and implements the project database structures within approved scope.
+description: Designs and produces the project database structures within approved scope.
 mode: subagent
 permission:
   read: allow

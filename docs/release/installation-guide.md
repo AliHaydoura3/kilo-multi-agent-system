@@ -72,9 +72,8 @@ Use only free providers or locally-run models to comply with the project's free-
 
 After opening the project and configuring a model:
 
-1. Open the agent picker in Kilo (for example, via the agent switcher in Kilo Desktop).
-2. Confirm the Chief Orchestrator (`chief-orchestrator`) appears as a selectable primary agent.
-3. Confirm the ten specialist agents appear as subagents:
+1. Confirm the Chief Orchestrator (`chief-orchestrator`) is available as a **primary agent** (selectable as your active agent in Kilo).
+2. Confirm the ten specialist agents exist under `.kilo/agents/` as **subagents**:
    - `business-analyst`
    - `solution-architect`
    - `frontend-engineer`
@@ -85,9 +84,20 @@ After opening the project and configuring a model:
    - `code-reviewer`
    - `integration-engineer`
    - `technical-writer`
-4. Confirm skills are available under their respective names (for example, `requirements-analysis`, `software-architecture`, `software-testing`, `security-analysis`, `code-review`, `integration-engineering`, `technical-documentation`).
+3. Confirm skills are available under their respective names (for example, `requirements-analysis`, `software-architecture`, `software-testing`, `security-analysis`, `code-review`, `integration-engineering`, `technical-documentation`).
 
-Exact discovery steps depend on your Kilo version and UI. Refer to your Kilo documentation for the agent picker location.
+### Primary agents vs subagents
+
+- The Chief Orchestrator is a **primary agent**: you select it as your active agent and it coordinates everything.
+- The ten specialists are **subagents**: they are not selected directly as your active agent. Instead, the Chief Orchestrator delegates tasks to them when you use a command (for example `/feature`) or ask the orchestrator to break down work. You do not invoke subagents from the agent picker.
+
+### Commands, rules, and skills
+
+- **Commands** (`/feature`, `/fix`, `/review`) are reusable workflows under `.kilo/commands/` routed to the Chief Orchestrator.
+- **Rules** (`.kilo/rules/*.md`) are project-wide instructions loaded via `kilo.jsonc` and apply to all agents.
+- **Skills** (`.kilo/skills/*/SKILL.md`) are reusable capability procedures referenced by agent skill permissions.
+
+Exact discovery and invocation steps depend on your Kilo version and UI. Refer to your Kilo documentation for the agent picker and command execution location.
 
 ## 7. Permissions and approvals
 
