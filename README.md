@@ -36,7 +36,7 @@ The following are **documented strategies only**, not configured servers or runt
 
 ## Installation
 
-See `docs/release/installation-guide.md`.
+See `docs/release/installation-guide.md`, or view it directly on GitHub: https://github.com/AliHaydoura3/kilo-multi-agent-system/blob/main/docs/release/installation-guide.md
 
 ## Configuration
 
