@@ -44,11 +44,11 @@ Kilo discovers agents, skills, and rules from `.kilo/`. Project configuration is
 
 ## License
 
-MIT License. Copyright (c) 2026 Ali Haydoura. See `LICENSE`.
+MIT License. Copyright (c) 2026 Ali Haydoura. See [LICENSE](https://github.com/AliHaydoura3/kilo-multi-agent-system/blob/main/LICENSE).
 
 ## Contributing
 
-See `CONTRIBUTING.md`.
+See [CONTRIBUTING.md](https://github.com/AliHaydoura3/kilo-multi-agent-system/blob/main/CONTRIBUTING.md).
 
 ## Limitations
 

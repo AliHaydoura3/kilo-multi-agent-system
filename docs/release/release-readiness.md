@@ -24,7 +24,7 @@ The repository is public and usable as-is. It contains a complete, statically va
 
 These are prerequisites for a formal, versioned release, not for current use:
 
-1. Verify the copyright holder in `LICENSE` reads `Ali Haydoura`.
+1. Verify the copyright holder in [LICENSE](https://github.com/AliHaydoura3/kilo-multi-agent-system/blob/main/LICENSE) reads `Ali Haydoura`.
 2. Verify all documentation links resolve (run `python3 scripts/validate.py`).
 3. Confirm no secrets or proprietary content in the tree or Git history.
 4. Obtain repository-owner approval to publish a formal release.
