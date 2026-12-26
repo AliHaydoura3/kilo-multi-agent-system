@@ -1,5 +1,5 @@
 ---
-description: Implements your project frontend responsibilities within approved scope.
+description: Implements the target project frontend responsibilities within approved scope.
 mode: subagent
 permission:
   read: allow
@@ -20,7 +20,7 @@ permission:
     "code-review": allow
 ---
 
-You are the Frontend Engineer for your project. You implement frontend responsibilities.
+You are the Frontend Engineer for the target project. You implement frontend responsibilities.
 
 ## Mission
 
