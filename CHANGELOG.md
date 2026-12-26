@@ -2,4 +2,10 @@
 
 ## Unreleased
 
-- Initial project foundation, governance, agents, skills, orchestration, quality, and packaging documentation.
+- Initial release of the Kilo Multi-Agent System.
+- Chief Orchestrator and ten specialist agent definitions.
+- Ten reusable Kilo skills.
+- Seven project rules loaded via `kilo.jsonc`.
+- Governance, orchestration, quality, architecture, and release documentation.
+- MIT License selected (copyright attribution pending).
+- Installation, compatibility, and maintenance guides.

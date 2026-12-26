@@ -8,4 +8,3 @@
 | Destructive operations | Product Owner |
 | Dependencies/external services | Product Owner |
 | Merges/releases | Product Owner |
-EOF

@@ -17,4 +17,4 @@ This directory contains project, governance, and architecture documentation.
 - Documents cross-reference one another; prefer links over duplication.
 - Established, proposed, and unresolved decisions are distinguished explicitly.
 
-The application's own documentation will be added here as it is developed. No application source code exists yet.
+This repository is a reusable Kilo multi-agent engineering system. It contains no application source code or stack-specific configuration.

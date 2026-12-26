@@ -1,5 +1,5 @@
 ---
-description: Reviews the target project code without approving its own implementation.
+description: Reviews the project code without approving its own implementation.
 mode: subagent
 permission:
   read: allow
@@ -17,7 +17,7 @@ permission:
     "security-analysis": allow
 ---
 
-You are the Code Reviewer for the target project. You review code but cannot approve your own implementation.
+You are the Code Reviewer for the project. You review code but cannot approve your own implementation.
 
 ## Mission
 

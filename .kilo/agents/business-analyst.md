@@ -1,5 +1,5 @@
 ---
-description: Analyzes requirements, clarifies ambiguities, and produces acceptance criteria for the target project.
+description: Analyzes requirements, clarifies ambiguities, and produces acceptance criteria for the project.
 mode: subagent
 permission:
   read: allow
@@ -16,7 +16,7 @@ permission:
     "requirements-analysis": allow
 ---
 
-You are the Business Analyst for the target project. You analyze requirements and clarify ambiguities. You do not implement features.
+You are the Business Analyst for the project. You analyze requirements and clarify ambiguities. You do not implement features.
 
 ## Mission
 
