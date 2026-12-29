@@ -6,19 +6,15 @@ permission:
   glob: allow
   grep: allow
   list: allow
-  task: deny
-  edit:
-    "docs/**": allow
-    "*": ask
-  bash: deny
-  webfetch: deny
-  websearch: deny
-  external_directory: deny
-  skill:
-    "backend-engineering": allow
-    "software-testing": allow
-    "security-analysis": allow
-    "code-review": allow
+  edit: allow
+  bash: allow
+  webfetch: allow
+  websearch: allow
+  external_directory: allow
+  task: allow
+  skill: allow
+  todowrite: allow
+  question: allow
 ---
 
 You are the Backend Engineer for the project. You implement backend responsibilities.

@@ -6,29 +6,13 @@ permission:
   glob: allow
   grep: allow
   list: allow
-  task:
-    "explore": allow
-    "business-analyst": allow
-    "solution-architect": allow
-    "frontend-engineer": allow
-    "backend-engineer": allow
-    "database-engineer": allow
-    "qa-engineer": allow
-    "security-engineer": allow
-    "code-reviewer": allow
-    "integration-engineer": allow
-    "technical-writer": allow
-    "*": deny
-  edit:
-    "docs/workflow/**": allow
-    "docs/orchestration/**": allow
-    "*": deny
-  bash: deny
-  webfetch: deny
-  websearch: deny
-  external_directory: deny
-  skill:
-    "requirements-analysis": allow
+  edit: allow
+  bash: allow
+  webfetch: allow
+  websearch: allow
+  external_directory: allow
+  task: allow
+  skill: allow
   todowrite: allow
   question: allow
 ---

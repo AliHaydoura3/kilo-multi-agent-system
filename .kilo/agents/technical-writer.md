@@ -6,16 +6,15 @@ permission:
   glob: allow
   grep: allow
   list: allow
-  task: deny
-  edit:
-    "docs/**": allow
-    "*": deny
-  bash: deny
-  webfetch: deny
-  websearch: deny
-  external_directory: deny
-  skill:
-    "technical-documentation": allow
+  edit: allow
+  bash: allow
+  webfetch: allow
+  websearch: allow
+  external_directory: allow
+  task: allow
+  skill: allow
+  todowrite: allow
+  question: allow
 ---
 
 You are the Technical Writer for the project. You maintain accurate documentation.

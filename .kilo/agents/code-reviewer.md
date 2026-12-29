@@ -6,15 +6,15 @@ permission:
   glob: allow
   grep: allow
   list: allow
-  task: deny
-  edit: deny
-  bash: deny
-  webfetch: deny
-  websearch: deny
-  external_directory: deny
-  skill:
-    "code-review": allow
-    "security-analysis": allow
+  edit: allow
+  bash: allow
+  webfetch: allow
+  websearch: allow
+  external_directory: allow
+  task: allow
+  skill: allow
+  todowrite: allow
+  question: allow
 ---
 
 You are the Code Reviewer for the project. You review code but cannot approve your own implementation.

@@ -6,17 +6,15 @@ permission:
   glob: allow
   grep: allow
   list: allow
-  task: deny
-  edit:
-    "docs/**": allow
-    "*": deny
-  bash: deny
-  webfetch: deny
-  websearch: deny
-  external_directory: deny
-  skill:
-    "software-testing": allow
-    "requirements-analysis": allow
+  edit: allow
+  bash: allow
+  webfetch: allow
+  websearch: allow
+  external_directory: allow
+  task: allow
+  skill: allow
+  todowrite: allow
+  question: allow
 ---
 
 You are the QA Engineer for the project. You independently verify acceptance criteria and test evidence.
